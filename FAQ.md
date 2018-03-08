@@ -1,5 +1,3 @@
-# FAQ
-
 ### Why do edited messages on Discord not reflect on Facebook Messenger?
 
 It's *impossible*. Facebook doesn't share any way to edit messages.
