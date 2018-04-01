@@ -6,7 +6,7 @@
 - Install Git - download [here](https://git-scm.com/download/win), make sure to add Git to PATH
 - Install Node.js - download [here](https://nodejs.org/en/download/) (**version 8.x.x at least**)
 - Download Miscord using `npm install -g miscord` as administrator/root
-- Proceed to [configuration](../configuration)
+- Proceed to [configuration](../#configuration)
 
 <a name="local"></a>
 ## Local install
@@ -16,7 +16,7 @@
 - Clone Miscord using `git clone https://github.com/Bjornskjald/miscord.git` in command line
 - Enter the directory with `cd miscord`
 - Install dependencies with `npm install`
-- Proceed to [configuration](../configuration)
+- Proceed to [configuration](../#configuration)
 
 <a name="docker"></a>
 ## Docker install
