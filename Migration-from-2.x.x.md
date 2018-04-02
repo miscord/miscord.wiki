@@ -1,1 +1,2 @@
-TODO;
+- Move your config.json to your system's config path (see [here](https://github.com/Bjornskjald/miscord#configuration))
+- TODO: write rest of the steps.
