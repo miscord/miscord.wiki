@@ -5,7 +5,7 @@
 
 - Install Git - download [here](https://git-scm.com/download/win), make sure to add Git to PATH
 - Install Node.js - download [here](https://nodejs.org/en/download/) (**version 8.x.x at least**)
-- Download Miscord using `npm install -g miscord` as administrator/root
+- Download Miscord using `npm install -g miscord` as administrator/root (or follow the guide [here](https://github.com/sindresorhus/guides/blob/master/npm-global-without-sudo.md) to install global packages without admin permissions)
 - Proceed to [configuration](../#configuration)
 
 <a name="local"></a>
