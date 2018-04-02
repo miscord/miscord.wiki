@@ -1,3 +1,9 @@
+### NPM update
+
+```bash
+npm update -g miscord
+```
+
 ### Git update
 
 ```bash
