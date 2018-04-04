@@ -1,5 +1,5 @@
 If you want to map multiple channels to one Facebook chat, you can use custom mapping. (`custom` in the config)  
-Format: `"<facebook thread id>": "<discord channel name>"`  
+Format: `"<facebook thread id>": "<discord channel name or id>"`  
 Example:  
 ```javascript
 {
