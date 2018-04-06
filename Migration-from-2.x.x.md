@@ -1,3 +1,3 @@
 - Move your config.json to your system's config path (see [here](../#configuration))
 - Install Miscord globally using NPM (see [here](install#npm))
-- TODO: write rest of the steps.
+- TODO: add more details?
