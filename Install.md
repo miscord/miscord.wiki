@@ -2,6 +2,8 @@
 
 ## Install Node.js
 
+**Required for NPM global and local install**
+
 The latest `LTS` version of Node.js is recommended. 
 
 If none or low version of Node.js is installed, you need install the latest version of Node.js according to the following instructions：
