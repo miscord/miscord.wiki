@@ -10,11 +10,11 @@ If none or low version of Node.js is installed, you need install the latest vers
 
 1. **For Windows**: please visit [https://nodejs.org/](https://nodejs.org/) to download the latest `LTS` version of Node.js and then, install it using the default options.
 2. **For Mac**: the same as Windows.
-3. **For Linux**: using source code to install is recommended, because in this way, you don't need to configure the `path`.  If you fail to install with source code, you can also use the binary version of Node.js directly.
+3. **For Linux**: using package manager to install is recommended, because in this way, you don't need to configure the `path`.  If you fail, you can also use the binary version of Node.js directly.
 
     - **using package manager**: follow the instructions [here](https://nodejs.org/en/download/package-manager/)
-	- **with source package**: visit [official Node.js website](https://nodejs.org/en/download/) to download the latest version of *Source Code* (or using `wget` in shell), unzip(`tar -xzvf node-xxx.tar.gz`), switch to the root directory(`cd node-xxx`), execute `./configure`, `./make` and `./make install` in order.
 	- **using binary version**: visit [official Node.js website](https://nodejs.org/en/download/) to download the latest *Linux Binaries* (or using command `wget` to download), unzip (`tar -xzvf node-xxx.tar.gz`), add the absolute path of bin directory to system `PATH` after extracting.
+	- **with source package**: visit [official Node.js website](https://nodejs.org/en/download/) to download the latest version of *Source Code* (or using `wget` in shell), unzip(`tar -xzvf node-xxx.tar.gz`), switch to the root directory(`cd node-xxx`), execute `./configure`, `./make` and `./make install` in order.
 
 You can execute `node -v` in shell to check if the expected version of Node.js is installed successfully:
 
