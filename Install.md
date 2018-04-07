@@ -14,7 +14,7 @@ If none or low version of Node.js is installed, you need install the latest vers
 
     - **using package manager**: follow the instructions [here](https://nodejs.org/en/download/package-manager/)
 	- **using binary version**: visit [official Node.js website](https://nodejs.org/en/download/) to download the latest *Linux Binaries* (or using command `wget` to download), unzip (`tar -xzvf node-xxx.tar.gz`), add the absolute path of bin directory to system `PATH` after extracting.
-	- **with source package**: visit [official Node.js website](https://nodejs.org/en/download/) to download the latest version of *Source Code* (or using `wget` in shell), unzip(`tar -xzvf node-xxx.tar.gz`), switch to the root directory(`cd node-xxx`), execute `./configure`, `./make` and `./make install` in order.
+	- **with source package**: visit [official Node.js website](https://nodejs.org/en/download/) to download the latest version of *Source Code* (or using `wget` in shell), unzip (`tar -xzvf node-xxx.tar.gz`), switch to the root directory (`cd node-xxx`), execute `./configure`, `./make` and `./make install` in order.
 
 You can execute `node -v` in shell to check if the expected version of Node.js is installed successfully:
 
@@ -25,7 +25,7 @@ You can execute `node -v` in shell to check if the expected version of Node.js i
 ## NPM global package
 
 - Install Git - download [here](https://git-scm.com/download/win), make sure to add Git to PATH
-- Download Miscord using `npm install -g miscord` as administrator/root (or follow the guide [here](https://github.com/sindresorhus/guides/blob/master/npm-global-without-sudo.md) to install global packages without admin permissions)
+- Download Miscord using `npm install -g miscord` （In Mac or Linux, prefix `sudo` is needed if you are not root user, i.e. `sudo npm install -g miscord` or follow the guide [here](https://github.com/sindresorhus/guides/blob/master/npm-global-without-sudo.md) to install global packages without admin permissions)
 - Proceed to [configuration](../#configuration)
 
 <a name="local"></a>
