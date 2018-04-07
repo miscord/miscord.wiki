@@ -25,7 +25,8 @@ You can execute `node -v` in shell to check if the expected version of Node.js i
 ## NPM global package
 
 - Install Git - download [here](https://git-scm.com/download/win), make sure to add Git to PATH
-- Download Miscord using `npm install -g miscord` （In Mac or Linux, prefix `sudo` is needed if you are not root user, i.e. `sudo npm install -g miscord` or follow the guide [here](https://github.com/sindresorhus/guides/blob/master/npm-global-without-sudo.md) to install global packages without admin permissions)
+- Download Miscord using `npm install -g miscord` （In Mac or Linux, prefix `sudo` is needed if you are not root user, i.e. `sudo npm install -g miscord`)  
+You can follow the guide [here](https://github.com/sindresorhus/guides/blob/master/npm-global-without-sudo.md) to install global packages without admin permissions
 - Proceed to [configuration](../#configuration)
 
 <a name="local"></a>
