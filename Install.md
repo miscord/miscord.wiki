@@ -1,10 +1,27 @@
 # Installation
 
+## Install Node.js
+
+The latest `LTS` version of Node.js is recommended. 
+
+If none or low version of Node.js is installed, you need install the latest version of Node.js according to the following instructions：
+
+1. **For Windows**: please visit [https://nodejs.org/](https://nodejs.org/) to download the latest `LTS` version of Node.js and then, install it using the default options.
+2. **For Mac**: the same as Windows.
+3. **For Linux**: using source code to install is recommended, because in this way, you don't need to configure the `path`.  If you fail to install with source code, you can also use the binary version of Node.js directly.
+
+	- **with source package**： visit [Official website of Node](https://nodejs.org/en/download/) to download the latest version of *Source Code**(or using `wget` in shell), unzip(`tar -xzvf node-xxx.tar.gz`), switch to the root directory(`cd node-xxx`), execute `./configure`, `./make` and `./make install` in order。
+	- **using binary version**：visit [Official website of Node](https://nodejs.org/en/download/) to download the latest **Linux Binaries**(or using command `wget` to download), unzip(`tar -xzvf node-xxx.tar.gz`), add the absolute path of bin directory to system `PATH` after extracting。
+
+You can execute `node -v` in shell to check if the expected version of Node.js is installed successfully：
+
+	$ node -v
+	v8.9.4
+
 <a name="npm"></a>
 ## NPM global package
 
 - Install Git - download [here](https://git-scm.com/download/win), make sure to add Git to PATH
-- Install Node.js - download [here](https://nodejs.org/en/download/) (**version 8.x.x at least**)
 - Download Miscord using `npm install -g miscord` as administrator/root (or follow the guide [here](https://github.com/sindresorhus/guides/blob/master/npm-global-without-sudo.md) to install global packages without admin permissions)
 - Proceed to [configuration](../#configuration)
 
@@ -12,7 +29,6 @@
 ## Local install
 
 - Install Git - download [here](https://git-scm.com/download/win), make sure to add Git to PATH
-- Install Node.js - download [here](https://nodejs.org/en/download/) (**version 8.x.x at least**)
 - Clone Miscord using `git clone https://github.com/Bjornskjald/miscord.git` in command line
 - Enter the directory with `cd miscord`
 - Install dependencies with `npm install`
