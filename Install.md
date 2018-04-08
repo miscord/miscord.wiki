@@ -22,7 +22,7 @@ You can execute `node -v` in shell to check if the expected version of Node.js i
 	v8.9.4
 
 <a name="npm"></a>
-## NPM global package
+## NPM global package (recommended)
 
 - Install Git - download [here](https://git-scm.com/download/win), make sure to add Git to PATH
 - Download Miscord using `npm install -g miscord` （In Mac or Linux, prefix `sudo` is needed if you are not root user, i.e. `sudo npm install -g miscord`)  
