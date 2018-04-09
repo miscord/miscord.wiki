@@ -24,7 +24,6 @@ You can execute `node -v` in shell to check if the expected version of Node.js i
 <a name="npm"></a>
 ## NPM global package (recommended)
 
-- Install Git - download [here](https://git-scm.com/download/win), make sure to add Git to PATH
 - Download Miscord using `npm install -g miscord` （In Mac or Linux, prefix `sudo` is needed if you are not root user, i.e. `sudo npm install -g miscord`)  
 You can follow the guide [here](https://github.com/sindresorhus/guides/blob/master/npm-global-without-sudo.md) to install global packages without admin permissions
 - Proceed to [configuration](../#configuration)
@@ -32,7 +31,6 @@ You can follow the guide [here](https://github.com/sindresorhus/guides/blob/mast
 <a name="local"></a>
 ## Local install
 
-- Install Git - download [here](https://git-scm.com/download/win), make sure to add Git to PATH
 - Clone Miscord using `git clone https://github.com/Bjornskjald/miscord.git` in command line
 - Enter the directory with `cd miscord`
 - Install dependencies with `npm install`
