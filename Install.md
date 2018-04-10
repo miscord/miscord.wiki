@@ -24,8 +24,7 @@ You can execute `node -v` in shell to check if the expected version of Node.js i
 <a name="snap"></a>
 ## Snap install (Linux only) (recommended)
 
-- Check if you have `snap` installed by running `which snap` (should print path, eg. `/usr/bin/snap`)
-- Install Miscord using `sudo snap install miscord`
+- Follow the instructions [here](https://snapcraft.io/miscord)
 - Proceed to [configuration](../#configuration)
 
 <a name="npm"></a>
