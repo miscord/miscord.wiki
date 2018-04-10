@@ -21,10 +21,17 @@ You can execute `node -v` in shell to check if the expected version of Node.js i
 	$ node -v
 	v8.9.4
 
-<a name="npm"></a>
-## NPM global package (recommended)
+<a name="snap"></a>
+## Snap install (Linux only) (recommended)
 
-- Download Miscord using `npm install -g miscord`  
+- Check if you have `snap` installed by running `which snap` (should print path, eg. `/usr/bin/snap`)
+- Install Miscord using `sudo snap install miscord`
+- Proceed to [configuration](../#configuration)
+
+<a name="npm"></a>
+## NPM global package
+
+- Install Miscord using `npm install -g miscord`  
 (On Mac or Linux, prefix `sudo` is needed if you are not root user, i.e. `sudo npm install -g miscord`)  
 You can follow the guide [here](https://github.com/sindresorhus/guides/blob/master/npm-global-without-sudo.md) to install global packages without admin permissions
 - Proceed to [configuration](../#configuration)
