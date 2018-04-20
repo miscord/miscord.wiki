@@ -1,5 +1,3 @@
-# Installation
-
 ## Install Node.js
 
 **Required for _NPM global_ and _local install_**
