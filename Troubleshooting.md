@@ -1,5 +1,3 @@
-# Troubleshooting
-
 - Restart the bridge
 - Remove appstate.json file
 - Check your internet connection
