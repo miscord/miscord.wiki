@@ -1,5 +1,3 @@
-# Filtering Facebook chats
-
 - to show **only** the channels you chose, fill the whitelist (`MESSENGER_FILTER_WHITELIST`)
 - to **don't show** the channels you chose, fill the blacklist (`MESSENGER_FILTER_BLACKLIST`)
 
