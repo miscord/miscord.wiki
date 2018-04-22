@@ -20,7 +20,7 @@ You can execute `node -v` in shell to check if the expected version of Node.js i
 	v8.9.4
 
 <a name="snap"></a>
-## Snap install (Linux only) (recommended)
+## Snap install (Linux 32/64-bit only) (recommended)
 
 - Follow the instructions [here](https://snapcraft.io/miscord)
 - Proceed to [configuration](../#configuration)
