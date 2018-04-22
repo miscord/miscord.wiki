@@ -1,4 +1,4 @@
-## Install Node.js
+# Install Node.js - the engine required to run Miscord
 
 **Required for _NPM global_ and _local install_**
 
@@ -18,6 +18,8 @@ You can execute `node -v` in shell to check if the expected version of Node.js i
 
 	$ node -v
 	v8.9.4
+
+# Install Miscord
 
 <a name="snap"></a>
 ## Snap install (Linux 32/64-bit only) (recommended)
