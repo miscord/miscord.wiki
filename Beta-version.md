@@ -16,4 +16,4 @@ git checkout master
 
 - .zip
 
-Download a .zip from the dev branch [here](../../tree/dev)
+Download a .zip from the dev branch [here](../tree/dev)
