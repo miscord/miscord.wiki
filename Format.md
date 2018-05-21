@@ -5,14 +5,21 @@ Supported variables:
 - `{message}` or `{content}`
 - `{source}` (`Discord` or `Messenger: group name` in case of Messenger linking)
 
-Example:
+**Example:**  
+Config:
+```json
+{
+  "format": "[{username}] {source} {message}",
+  "sourceFormat": {
+    "discord": "(D)",
+    "messenger": "(M - {name})"
+  }
+}
 ```
-[{username}] {message}
-```
-will result in messages like this:
-```
-[Bjornskjald] hello
-```
+| Username | Input message | Source | Output message |
+| -------- | ------------- | ------ | -------------- |
+| Bjornskjald | Hello world! | Discord | [Bjornskjald] (D) Hello world! |
+| Bjornskjald | Hello from Messenger | Messenger (Group name: "Testing") | [Bjornskjald] (M - Testing) Hello from Messenger |
 
 Source formats are also configurable:
 - Discord (`config.messenger.sourceFormat.discord`): default `(Discord)`
