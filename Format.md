@@ -15,5 +15,5 @@ will result in messages like this:
 ```
 
 Source formats are also configurable:
-- Discord (`config.messenger.sourceFormat.discord`): default `Discord`
-- Messenger (`config.messenger.sourceFormat.messenger`): default `Messenger: {name}`
+- Discord (`config.messenger.sourceFormat.discord`): default `(Discord)`
+- Messenger (`config.messenger.sourceFormat.messenger`): default `(Messenger: {name})`
