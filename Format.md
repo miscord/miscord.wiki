@@ -13,3 +13,7 @@ will result in messages like this:
 ```
 [Bjornskjald] hello
 ```
+
+Source formats are also configurable:
+- Discord (`config.messenger.sourceFormat.discord`): default `Discord`
+- Messenger (`config.messenger.sourceFormat.messenger`): default `Messenger: {name}`
