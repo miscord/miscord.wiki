@@ -1,6 +1,6 @@
-# Install Node.js - the engine required to run Miscord
+# Node.js is required to run Miscord
 
-**Required for _NPM global_ and _local install_**
+> (unless you run from binaries or Docker)
 
 The latest `LTS` version of Node.js is recommended. 
 
