@@ -16,5 +16,6 @@ You can follow the guide [here](https://github.com/sindresorhus/guides/blob/mast
 <a name="docker"></a>
 ## Docker install
 ```
-docker run -d -e MESSENGER_LOGIN=facebook@username.or.email -e MESSENGER_PASSWORD=yourfacebookpass -e DISCORD_TOKEN=token bjornskjald/miscord
+docker run -d bjornskjald/miscord
+cp config.json /var/lib/docker/volumes/(long_volume_name)/_data/
 ```
