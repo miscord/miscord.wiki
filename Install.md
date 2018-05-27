@@ -13,14 +13,6 @@
 You can follow the guide [here](https://github.com/sindresorhus/guides/blob/master/npm-global-without-sudo.md) to install global packages without admin permissions
 - Proceed to [configuration](../#configuration)
 
-<a name="local"></a>
-## Local install
-
-- Clone Miscord using `git clone https://github.com/Bjornskjald/miscord.git` in command line
-- Enter the directory with `cd miscord`
-- Install dependencies with `npm install`
-- Proceed to [configuration](../#configuration)
-
 <a name="docker"></a>
 ## Docker install
 ```
