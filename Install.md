@@ -15,8 +15,7 @@ You can follow the guide [here](https://github.com/sindresorhus/guides/blob/mast
 
 <a name="docker"></a>
 ## Docker install
+*Create a folder with your config.json*
 ```
-docker run -d --name miscord bjornskjald/miscord
-docker inspect --format="{{.Mounts}}" miscord
-cp config.json /var/lib/docker/volumes/(long_volume_name)/_data/
+docker run -d --name miscord -v your_folder:/config bjornskjald/miscord
 ```
