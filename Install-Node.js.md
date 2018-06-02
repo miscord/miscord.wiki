@@ -1,6 +1,6 @@
 # Node.js is required to run Miscord
 
-> (unless you run from binaries or Docker)
+> (unless you run from binaries or Docker, then you don't need it)
 
 The latest `LTS` version of Node.js is recommended. 
 
