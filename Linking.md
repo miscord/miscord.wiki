@@ -10,7 +10,7 @@ Linking two (or more) Messenger chats (`config.messenger.link`)
 }
 ```
 
-[*Thread ID?*](../FAQ#where-to-find-thread-id)
+[*Thread ID?*](FAQ#where-to-find-thread-id)
 
 So, chat A will be linked to chat B, and chats C, D and E will be linked with each other.
 
