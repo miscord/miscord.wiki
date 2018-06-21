@@ -53,19 +53,19 @@
   </tr>
   <tr>
     <td><code>filter.whitelist</code></td>
-    <td>Messenger chat filtering (see <a href="../../wiki/filtering">here</a>)</td>
+    <td>Messenger chat filtering (see <a href="../filtering">here</a>)</td>
     <td>:heavy_check_mark:</td>
     <td><code>[]</code></td>
   </tr>
   <tr>
     <td><code>filter.blacklist</code></td>
-    <td>Messenger chat filtering (see <a href="../../wiki/filtering">here</a>)</td>
+    <td>Messenger chat filtering (see <a href="../filtering">here</a>)</td>
     <td>:heavy_check_mark:</td>
     <td><code>[]</code></td>
   </tr>
   <tr>
     <td><code>format</code></td>
-    <td>Format of the message (see <a href="../../wiki/format">here</a>)</td>
+    <td>Format of the message (see <a href="../format">here</a>)</td>
     <td>:heavy_check_mark:</td>
     <td><code>*{username}*: {message}</code></td>
   </tr>
