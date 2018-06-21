@@ -133,4 +133,10 @@
     <td>:heavy_check_mark:</td>
     <td><code>true</code></td>
   </tr>
+  <tr>
+    <td><code>massMentions</code></td>
+    <td>Allows mentioning `@everyone` and `@here`</td>
+    <td>:heavy_check_mark:</td>
+    <td><code>true</code></td>
+  </tr>
 </table>
