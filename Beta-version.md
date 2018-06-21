@@ -17,3 +17,5 @@ git checkout master
 - .zip
 
 Download a .zip from the dev branch [here](../tree/dev)
+
+Currently there are no binaries from beta versions.
