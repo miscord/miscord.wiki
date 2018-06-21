@@ -14,4 +14,4 @@ miscord
 
 # More detailed guide
 
-(see sidebar)
+[`start here`](Install)
