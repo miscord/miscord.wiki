@@ -1,9 +1,17 @@
-Welcome to the miscord wiki!
+# Quick start
 
-List of contents:
-* [Custom mapping](Custom-mapping)
-* [FAQ](faq)
-* [Filtering](Filtering)
-* [Install guide](Install)
-* [Troubleshooting](Troubleshooting)
-* [Updating](Updating)
+[`https://nodejs.org/en/download/`](https://nodejs.org/en/download/)
+
+```
+npm install -g miscord
+```
+
+[`https://miscord.net/config-generator.html`](https://miscord.net/config-generator.html)
+
+```
+miscord
+```
+
+# More detailed guide
+
+(see sidebar)
