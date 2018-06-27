@@ -24,8 +24,8 @@
     <td><code>true</code></td>
   </tr>
   <tr>
-    <td><code>ownerID</code></td>
-    <td>Discord owner's ID</td>
+    <td><code>errorChannel</code></td>
+    <td>Channel/user ID for reporting errors</td>
     <td>:heavy_check_mark:</td>
     <td><code>(none)</code></td>
   </tr>
