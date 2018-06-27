@@ -1,5 +1,6 @@
 - Restart the bridge
 - Remove appstate.json file
+- If you're hosting Miscord on the cloud and get errors about login review, run Miscord on your own PC and copy appstate.json to your server
 - Check your internet connection
 - Make sure no text in config has trailing spaces
 - Login with a browser to check for pending login reviews
