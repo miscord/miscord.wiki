@@ -8,7 +8,7 @@
     <th>Default value</th>
   </tr>
   <tr>
-    <td rowspan="3">
+    <td rowspan="4">
       Miscord<br />
       <code>*</code>
     </td>
@@ -26,6 +26,12 @@
   <tr>
     <td><code>errorChannel</code></td>
     <td>Channel/user ID for reporting errors</td>
+    <td>:heavy_check_mark:</td>
+    <td><code>(none)</code></td>
+  </tr>
+  <tr>
+    <td><code>commandChannel</code></td>
+    <td>Channel/user ID for executing config commands</td>
     <td>:heavy_check_mark:</td>
     <td><code>(none)</code></td>
   </tr>
