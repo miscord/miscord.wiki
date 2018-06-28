@@ -23,3 +23,7 @@ If you get an error and you're sure it's not your fault (read [troubleshooting](
 - Open that person's profile on Facebook and copy the link.
 - Go to [Find my Facebook ID](https://findmyfbid.com/)
 - Paste the link and click "Find Numeric ID"
+
+### Can I make Miscord ignore a single message?
+
+Yes, you can use `m!keep` prefix at the beginning of your message to make Miscord ignore that message.
