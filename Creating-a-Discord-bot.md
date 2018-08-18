@@ -35,3 +35,11 @@ https://discordapp.com/api/oauth2/authorize?client_id=4803666206452613&permissio
 - Open that link, choose your server and click "authorize"
 
 ![screenshot of the authorize button](https://static.bjorn.ml/miscord-wiki-screenshots/7.png)
+
+- Go back and enter the "bot" tab once again
+
+![screenshot of the bot tab](https://static.bjorn.ml/miscord-wiki-screenshots/4.png)
+
+- Copy the token and paste it into your config/config generator
+
+![screenshot of the bot tab](https://static.bjorn.ml/miscord-wiki-screenshots/8.png)
