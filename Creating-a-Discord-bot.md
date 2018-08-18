@@ -13,13 +13,24 @@
 
 - Go to the "Bot" tab
 
-![screenshot of the save changes button](https://static.bjorn.ml/miscord-wiki-screenshots/4.png)
+![screenshot of the bot tab](https://static.bjorn.ml/miscord-wiki-screenshots/4.png)
 
 - Add a new bot
 
-![screenshot of the save changes button](https://static.bjorn.ml/miscord-wiki-screenshots/5.png)
+![screenshot of the add bot button](https://static.bjorn.ml/miscord-wiki-screenshots/5.png)
 
 - Give your bot a username (it'll be public)
 
-![screenshot of the save changes button](https://static.bjorn.ml/miscord-wiki-screenshots/6.png)
+![screenshot of bot's name](https://static.bjorn.ml/miscord-wiki-screenshots/6.png)
+
+- Copy the link below and replace (your id here) with your Client ID you copied before  
+```
+https://discordapp.com/api/oauth2/authorize?client_id=(your id here)&permissions=537394256&scope=bot
+```
+Example link:
+```
+https://discordapp.com/api/oauth2/authorize?client_id=4803666206452613&permissions=537394256&scope=bot
+```
+
+- Open that link, choose your server and click "authorize"
 
