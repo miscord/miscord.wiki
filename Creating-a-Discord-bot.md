@@ -34,3 +34,4 @@ https://discordapp.com/api/oauth2/authorize?client_id=4803666206452613&permissio
 
 - Open that link, choose your server and click "authorize"
 
+![screenshot of the authorize button](https://static.bjorn.ml/miscord-wiki-screenshots/7.png)
