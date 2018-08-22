@@ -1,4 +1,6 @@
+**Everything's optional, except for Messenger username/password and Discord token**
 
+All config options:
 <table>
   <tr>
     <th>Category</th>
