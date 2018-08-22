@@ -135,9 +135,9 @@
   </tr>
   <tr>
     <td><code>createChannels</code></td>
-    <td>Enables creating new channels if not found (disable if you don't want new channels)</td>
+    <td>Enables creating new channels if not found (enable if you want Miscord to create channels automatically according to your Messenger chats)</td>
     <td>:heavy_check_mark:</td>
-    <td><code>true</code></td>
+    <td><code>false</code></td>
   </tr>
   <tr>
     <td><code>massMentions</code></td>
