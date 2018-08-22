@@ -94,7 +94,7 @@
     <td><code>(Messenger: {name})</code></td>
   </tr>
   <tr>
-    <td rowspan="7">
+    <td rowspan="8">
       Discord<br />
       <code>discord.*</code>
     </td>
