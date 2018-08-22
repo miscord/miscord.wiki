@@ -1,9 +1,6 @@
 <a name="npm"></a>
 ## NPM global package (recommended)
 
-- Easily installable if you already have Node.js
-- Works on almost every platform, including Android and Raspberry Pi
-
 - Install Node.js using instructions [here](node.js)
 - Install Miscord using `npm install -g miscord`  
 (On Mac or Linux, prefix `sudo` is needed if you are not root user, i.e. `sudo npm install -g miscord`)  
@@ -12,8 +9,6 @@ You can follow the guide [here](https://github.com/sindresorhus/guides/blob/mast
 
 <a name="docker"></a>
 ## Docker install
-
-- For more advanced users
 
 *Create a folder with your config.json*
 ```
