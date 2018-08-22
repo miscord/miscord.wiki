@@ -1,13 +1,3 @@
-<a name="snap"></a>
-## Snap install (Linux 64-bit only)
-
-- Can be installed using package manager
-- Works out of the box on newer versions of Ubuntu
-- Does **not** need Node.js
-
-- Follow the instructions [here](https://snapcraft.io/miscord)
-- Proceed to [configuration](../#configuration)
-
 <a name="npm"></a>
 ## NPM global package (recommended)
 
