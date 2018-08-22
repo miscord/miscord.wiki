@@ -36,7 +36,7 @@
     <td><code>(none)</code></td>
   </tr>
   <tr>
-    <td rowspan="9">
+    <td rowspan="7">
       Messenger<br />
       <code>messenger.*</code>
     </td>
@@ -77,7 +77,7 @@
   </tr>
   <tr>
     <td><code>sourceFormat</code></td>
-    <td>Format of the source in a Facebook message (see more <a href="Source-format">here</a>)</td>
+    <td>Format of the source in a Facebook message (see more <a href="format">here</a>)</td>
     <td>:heavy_check_mark:</td>
     <td><code>(Discord)</code></td>
   </tr>
