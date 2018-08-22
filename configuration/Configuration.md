@@ -58,14 +58,8 @@
     <td><code>false</code></td>
   </tr>
   <tr>
-    <td><code>filter.whitelist</code></td>
-    <td>Messenger chat filtering (see <a href="filtering">here</a>)</td>
-    <td>:heavy_check_mark:</td>
-    <td><code>[]</code></td>
-  </tr>
-  <tr>
-    <td><code>filter.blacklist</code></td>
-    <td>Messenger chat filtering (see <a href="filtering">here</a>)</td>
+    <td><code>filter</code></td>
+    <td>Messenger chat filtering (see more <a href="filtering">here</a>)</td>
     <td>:heavy_check_mark:</td>
     <td><code>[]</code></td>
   </tr>
@@ -82,16 +76,10 @@
     <td><code>false</code></td>
   </tr>
   <tr>
-    <td><code>sourceFormat.discord</code></td>
-    <td>Format of the Discord source in message</td>
+    <td><code>sourceFormat</code></td>
+    <td>Format of the source in a Facebook message (see more <a href="Source-format">here</a>)</td>
     <td>:heavy_check_mark:</td>
     <td><code>(Discord)</code></td>
-  </tr>
-  <tr>
-    <td><code>sourceFormat.messenger</code></td>
-    <td>Format of the Messenger source in message<br>Group name: <code>{name}</code></td>
-    <td>:heavy_check_mark:</td>
-    <td><code>(Messenger: {name})</code></td>
   </tr>
   <tr>
     <td rowspan="8">
