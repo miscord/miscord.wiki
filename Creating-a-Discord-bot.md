@@ -1,3 +1,5 @@
+- Go [here](https://discordapp.com/developers/applications/me)
+
 - Click "Create an application"
 
 ![screenshot of the big button with a plus sign](https://static.bjorn.ml/miscord-wiki-screenshots/1.png)
