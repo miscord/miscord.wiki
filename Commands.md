@@ -6,5 +6,7 @@ Commands available:
 - `get <key>` - gets value from the config
 - `link <Discord channel name or ID> <Facebook thread ID> [...more Facebook thread IDs]` - links one or more Facebook threads to a Discord channel
 - `unlink <Facebook thread ID>` - removes existing link from the channel map
+- `list` - shows existing connections
+- `showConfig` - shows the entire config (without username/password/token)
 - `help` - shows this message
 - `quit` - exits Miscord
