@@ -1,118 +1,43 @@
 **Everything's optional, except for Messenger username/password and Discord token**
 
-All config options:
-<table>
-  <tr>
-    <th>Category</th>
-    <th>Config variable</th>
-    <th>Description</th>
-    <th>Default value</th>
-  </tr>
-  <tr>
-    <td rowspan="4">
-      Miscord<br />
-      <code>*</code>
-    </td>
-    <td><code>logLevel</code></td>
-    <td>Log level (see <a href="https://github.com/npm/npmlog#loglevelprefix-message-">here</a>)</td>
-    <td><code>"info"</code></td>
-  </tr>
-  <tr>
-    <td><code>checkUpdates</code></td>
-    <td>Checking updates</td>
-    <td><code>true</code></td>
-  </tr>
-  <tr>
-    <td><code>errorChannel</code></td>
-    <td>Channel/user ID for reporting errors</td>
-    <td><code>(none)</code></td>
-  </tr>
-  <tr>
-    <td><code>commandChannel</code></td>
-    <td>Channel/user ID for executing config commands</td>
-    <td><code>(none)</code></td>
-  </tr>
-  <tr>
-    <td rowspan="7">
-      Messenger<br />
-      <code>messenger.*</code>
-    </td>
-    <td><code>username</code></td>
-    <td>Messenger username</td>
-    <td>:heavy_multiplication_x:</td>
-  </tr>
-  <tr>
-    <td><code>password</code></td>
-    <td>Messenger password</td>
-    <td>:heavy_multiplication_x:</td>
-  </tr>
-  <tr>
-    <td><code>forceLogin</code></td>
-    <td>Forces logging in to Facebook</td>
-    <td><code>false</code></td>
-  </tr>
-  <tr>
-    <td><code>filter</code></td>
-    <td>Messenger chat filtering (see more <a href="filtering">here</a>)</td>
-    <td><code>[]</code></td>
-  </tr>
-  <tr>
-    <td><code>format</code></td>
-    <td>Format of the message (see <a href="format">here</a>)</td>
-    <td><code>*{username}*: {message}</code></td>
-  </tr>
-  <tr>
-    <td><code>ignoreEmbeds</code></td>
-    <td>Disables embed parsing from Discord</td>
-    <td><code>false</code></td>
-  </tr>
-  <tr>
-    <td><code>sourceFormat</code></td>
-    <td>Format of the source in a Facebook message (see more <a href="format">here</a>)</td>
-    <td><code>(Discord)</code></td>
-  </tr>
-  <tr>
-    <td rowspan="8">
-      Discord<br />
-      <code>discord.*</code>
-    </td>
-    <td><code>token</code></td>
-    <td>Discord token</td>
-    <td>:heavy_multiplication_x:</td>
-  </tr>
-  <tr>
-    <td><code>guild</code></td>
-    <td>Discord guild (server)</td>
-    <td>(none)</td>
-  </tr>
-  <tr>
-    <td><code>category</code></td>
-    <td>Discord category name/id on the server</td>
-    <td>(none)</td>
-  </tr>
-  <tr>
-    <td><code>renameChannels</code></td>
-    <td>Renames channels according to Messenger</td>
-    <td><code>true</code></td>
-  </tr>
-  <tr>
-    <td><code>showEvents</code></td>
-    <td>Shows Facebook events on Discord</td>
-    <td><code>false</code></td>
-  </tr>
-  <tr>
-    <td><code>showFullNames</code></td>
-    <td>Shows Facebook users' full names alongside their nicknames on Discord</td>
-    <td><code>false</code></td>
-  </tr>
-  <tr>
-    <td><code>createChannels</code></td>
-    <td>Enables creating new channels if not found (enable if you want Miscord to create channels automatically according to your Messenger chats)</td>
-    <td><code>false</code></td>
-  </tr>
-  <tr>
-    <td><code>massMentions</code></td>
-    <td>Allows mentioning `@everyone` and `@here`</td>
-    <td><code>true</code></td>
-  </tr>
-</table>
+# [Config Generator](https://miscord.net/config-generator.html)
+
+# Miscord
+
+**Top-level values in the config**
+
+| Variable name | Description | Default value |
+|---------------|-------------|---------------|
+| `logLevel` | Log level (see [here](https://github.com/npm/npmlog#loglevelprefix-message-)) | `info` |
+| `checkUpdates` | Enables checking updates on every launch | `true` (`false` in beta 3.9.0) |
+| `errorChannel` | [Channel/user ID](https://support.discordapp.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-) for reporting errors | (none) |
+| `commandChannel` | [Channel/user ID](https://support.discordapp.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-) for executing config commands | (none) |
+
+# Messenger
+
+**These values should be in the `"messenger": {}` block**
+
+| Variable name | Description | Default value |
+|---------------|-------------|---------------|
+| `username` | Messenger username | :heavy_multiplication_x: |
+| `password` | Messenger password | :heavy_multiplication_x: |
+| `forceLogin` | Skips login reviews (if any) | `false` (in beta 3.9.0 `true`) |
+| `filter` | Messenger chat filtering (see more [here](filtering)) | `{ "whitelist": [], "blacklist": [] }` |
+| `format` | Format of the message (see [here](format)) | `*{username}*: {message}` |
+| `ignoreEmbeds` | Disables embed parsing from Discord | `false` |
+| `sourceFormat` | Format of the source in a Facebook message (see more [here](format)) | `{ "discord": "(Discord)", "messenger": "(Messenger: {name})" }` |
+
+# Discord
+
+**These values should be in the `"discord": {}` block**
+
+| Variable name | Description | Default value |
+|---------------|-------------|---------------|
+| `token` | Discord token | :heavy_multiplication_x: |
+| `guild` | Discord guild (server) | (none) |
+| `category` | Discord category name/id on the server | (none) |
+| `renameChannels` | Renames channels according to Messenger | `true` |
+| `showEvents` | Shows Facebook events on Discord (**note: it's currently broken, see [#275](https://github.com/miscord/miscord/issues/275)**) | `false` |
+| `showFullNames` | Shows Facebook users' full names alongside their nicknames on Discord | `false` |
+| `createChannels` | Enables creating new channels if not found (enable if you want Miscord to create channels automatically according to your Messenger chats) | `false` |
+| `massMentions` | Allows mentioning `@everyone` and `@here` | `true` |
