@@ -1,16 +1,14 @@
-<a name="npm"></a>
-## NPM global package (recommended)
+# :checkered_flag: Windows
 
-- Install Node.js using instructions [here](node.js)
-- Install Miscord using `npm install -g miscord`  
-(On Mac or Linux, prefix `sudo` is needed if you are not root user, i.e. `sudo npm install -g miscord`)  
-You can follow the guide [here](https://github.com/sindresorhus/guides/blob/master/npm-global-without-sudo.md) to install global packages without admin permissions
-- Proceed to [configuration](../#configuration)
+Download the .exe from [here](https://github.com/miscord/miscord/releases/latest)
 
-<a name="docker"></a>
-## Docker install
+# :apple: MacOS/:penguin: Linux
 
-*Create a folder with your config.json*
+Install Miscord using [NPM global package](NPM)
+
+# Docker
+
+*Create a folder with your config.json + channels.yml*
 ```
-docker run -d --name miscord -v your_folder:/config bjornskjald/miscord
+docker run -d -v your_folder:/config bjornskjald/miscord
 ```

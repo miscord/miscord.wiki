@@ -3,7 +3,8 @@ Welcome to Miscord's wiki!
 List of contents:
 
 - [`installation`](Install)
-  - [`npm`](Install#npm)
+  - [`npm`](NPM)
+  - [`binaries`](https://github.com/miscord/miscord/releases/latest)
   - [`docker`](Install#Docker)
 - [`configuration`](Configuration)
 - [`commands`](Commands)
