@@ -1,12 +1,12 @@
-# :checkered_flag: Windows
+## :checkered_flag: Windows
 
 Download the .exe from [here](https://github.com/miscord/miscord/releases/latest)
 
-# :apple: MacOS/:penguin: Linux
+## :apple: MacOS/:penguin: Linux
 
 Install Miscord using [NPM global package](NPM)
 
-# Docker
+## :whale: Docker
 
 *Create a folder with your config.json + channels.yml*
 ```
