@@ -1,6 +1,6 @@
 **Everything's optional, except for Messenger username/password and Discord token**
 
-# [Config Generator](https://miscord.net/config-generator.html)
+# [Config Generator - click here](https://miscord.net/config-generator.html)
 
 # Miscord
 
