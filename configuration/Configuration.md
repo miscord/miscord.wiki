@@ -9,7 +9,7 @@
 | Variable name | Description | Default value |
 |---------------|-------------|---------------|
 | `logLevel` | Log level (see [here](https://github.com/npm/npmlog#loglevelprefix-message-)) | `info` |
-| `checkUpdates` | Enables checking updates on every launch | `true` (`false` in beta 3.9.0) |
+| `checkUpdates` | Enables checking updates on every launch | `false` |
 | `errorChannel` | [Channel/user ID](https://support.discordapp.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-) for reporting errors | (none) |
 | `commandChannel` | [Channel/user ID](https://support.discordapp.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-) for executing config commands | (none) |
 
@@ -21,7 +21,7 @@
 |---------------|-------------|---------------|
 | `username` | Messenger username | :heavy_multiplication_x: |
 | `password` | Messenger password | :heavy_multiplication_x: |
-| `forceLogin` | Skips login reviews (if any) | `false` (in beta 3.9.0 `true`) |
+| `forceLogin` | Skips login reviews (if any) | `true` |
 | `filter` | Messenger chat filtering (see more [here](filtering)) | `{ "whitelist": [], "blacklist": [] }` |
 | `format` | Format of the message (see [here](format)) | `*{username}*: {message}` |
 | `ignoreEmbeds` | Disables embed parsing from Discord | `false` |
