@@ -1,5 +1,4 @@
-If you want to specify which Discord channel connects to which Facebook chat, you can use custom mapping.  
-Channel map is stored in file `channels.yml` (version 3.6.0+), every line is another connection.  
+Channel map is stored in file `channels.yml`, every line is another connection.  
 You can add your own connections like this:
 ```yaml
 'discord channel name or id': 'facebook thread id'
