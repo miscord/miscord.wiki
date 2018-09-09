@@ -9,7 +9,7 @@ List of contents:
 - [`configuration`](Configuration)
   - [`config generator`](https://miscord.net/config-generator.html)
   - [`all config properties`](Configuration)
-  - [`channels.yml`](Channels.yml)
+  - [`connections.yml`](Connections.yml)
   - [`[fb] formatting`](Format)
   - [`[fb] white/blacklist`](Filtering)
 - [`commands`](Commands)
