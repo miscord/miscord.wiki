@@ -10,3 +10,17 @@ Commands available:
 - `showConfig` - shows the entire config (without username/password/token)
 - `help` - shows this message
 - `quit` - exits Miscord
+
+## 3.10.x and newer
+
+Commands available:
+- `set` - sets value in the config
+- `get` - gets value from the config
+- `add` - adds a new connection
+- `remove` - removes an existing connection
+- `list` - shows existing connections
+- `link` - adds an endpoint to an existing connection
+- `unlink` - removes an endpoint from an existing connection
+- `showConfig` - shows the entire config
+- `help` - shows this message
+- `quit` - exits Miscord
