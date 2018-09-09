@@ -23,7 +23,7 @@ For each Discord channel there will be added a comment with that channel's name,
 Your connection list is stored in a file named `connections.yml`.
 Example format:
 ```yaml
-'connection name':
+connection name:
   - type: discord
     id: '1234'
     name: 'test channel'
