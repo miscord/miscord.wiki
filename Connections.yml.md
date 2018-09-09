@@ -32,6 +32,6 @@ connection name:
     name: 'Testing Facebook thread'
 ```
 
-Each connection entry consists of "endpoint" blocks, which have 3 properties: `type` (discord/messenger), `id` and `name`.
-When you add a new connection, `type` and `id` is required, `name` will be added automatically.
+Each connection entry consists of "endpoint" blocks, which have 3 properties: `type` (discord/messenger), `id` and `name`.  
+When you add a new connection, `type` and `id` is required, `name` will be added automatically.  
 You can add as many endpoints to one connections as you want.
