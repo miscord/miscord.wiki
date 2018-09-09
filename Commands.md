@@ -19,6 +19,7 @@ Commands available:
 - `add` - adds a new connection
 - `remove` - removes an existing connection
 - `list` - shows existing connections
+- `info` - shows endpoints of an existing connection
 - `link` - adds an endpoint to an existing connection
 - `unlink` - removes an endpoint from an existing connection
 - `showConfig` - shows the entire config
