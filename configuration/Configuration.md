@@ -2,8 +2,6 @@
 
 # [Config Generator - click here](https://miscord.net/config-generator.html)
 
-**List for 3.11.x, for 3.10.x, see [here](https://github.com/miscord/miscord/wiki/Configuration/4886326fda15c8b6165354e3dca152026c7e4abe)**
-
 # Miscord
 
 **Top-level values in the config**
