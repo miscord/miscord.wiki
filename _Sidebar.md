@@ -11,7 +11,7 @@ List of contents:
   - [`all config properties`](Configuration)
   - [`connections.yml`](Connections.yml)
   - [`[fb] formatting`](Format)
-  - [`[fb] white/blacklist`](Filtering)
+  - [`[fb] whitelist`](Whitelist)
 - [`commands`](Commands)
 - [`updating`](Updating)
 - [`beta version`](Beta-version)
