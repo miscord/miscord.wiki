@@ -6,12 +6,6 @@ It's *impossible*. Facebook doesn't share any way to edit messages.
 
 If you get an error and you're sure it's not your fault (read [troubleshooting](troubleshooting) or use Google, it doesn't bite), create an issue [here](https://github.com/miscord/miscord/issues/new).
 
-### How to bind existing Discord channel to a Facebook conversation?
-
-- Find that conversation's thread ID (see below)
-- Add a new channel on Discord in bot's category
-- Set that channel's topic to that thread ID you found
-
 ### Where to find "thread ID"?
 
 **Group**
