@@ -12,6 +12,9 @@
 | `checkUpdates` | Enables checking updates on every launch | `false` |
 | `errorChannel` | [Channel/user ID](https://support.discordapp.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-) for reporting errors | (none) |
 | `commandChannel` | [Channel/user ID](https://support.discordapp.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-) for executing config commands | (none) |
+| `consoleTimestamps` | Shows timestamps in the console | `false` |
+| `logsTimestamps` | Shows timestamps in the logs | `true` |
+| `timezone` | Timezone for plan time parsing | (none) |
 
 # Messenger
 
