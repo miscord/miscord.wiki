@@ -1,6 +1,12 @@
 **Everything's optional, except for Messenger username/password and Discord token**
 
-# [Config Generator - click here](https://miscord.net/config-generator.html)
+# [Config Generator](https://miscord.net/config-generator.html)
+
+Default location of config file:
+- Windows: `%appdata%/Miscord/config.json`
+- Mac: `~/Library/Application Support/Miscord/config.json`
+- Linux: `~/.config/Miscord/config.json`
+- Other: `~/.miscord/config.json`
 
 # Miscord
 
