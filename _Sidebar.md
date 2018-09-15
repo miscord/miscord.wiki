@@ -8,7 +8,7 @@ Welcome to Miscord's wiki!
   - [`docker`](Install#Docker)
 - [`configuration`](Configuration)
   - [`config generator`](https://miscord.net/config-generator.html)
-  - [`all config properties`](Configuration)
+  - [`detailed config`](Configuration)
   - [`creating a discord bot`](Creating-a-Discord-bot)
   - [`connections.yml`](Connections.yml)
   - [`[fb] formatting`](Format)
