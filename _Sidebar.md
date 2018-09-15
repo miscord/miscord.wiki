@@ -13,7 +13,8 @@ List of contents:
   - [`connections.yml`](Connections.yml)
   - [`[fb] formatting`](Format)
   - [`[fb] whitelist`](Whitelist)
-- [`launching`](Launching)
+- [`launching`](Launching)  
+
 - [`commands`](Commands)
 - [`updating`](Updating)
 - [`beta version`](Beta-version)
