@@ -9,7 +9,7 @@ Welcome to Miscord's wiki!
 - [`configuration`](Configuration)
   - [`config generator`](https://miscord.net/config-generator.html)
   - [`detailed config`](Configuration)
-  - [`discord bot`](Creating-a-Discord-bot)
+  - [`get a token`](Creating-a-Discord-bot)
   - [`connections.yml`](Connections.yml)
   - [`[fb] formatting`](Format)
   - [`[fb] whitelist`](Whitelist)
