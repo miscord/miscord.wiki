@@ -1,6 +1,6 @@
 Welcome to Miscord's wiki!
 
-List of contents:
+**Setup:**
 
 - [`installation`](Install)
   - [`npm`](NPM)
@@ -13,7 +13,9 @@ List of contents:
   - [`connections.yml`](Connections.yml)
   - [`[fb] formatting`](Format)
   - [`[fb] whitelist`](Whitelist)
-- [`launching`](Launching)  
+- [`launching`](Launching)
+
+**Usage:**
 
 - [`commands`](Commands)
 - [`updating`](Updating)
