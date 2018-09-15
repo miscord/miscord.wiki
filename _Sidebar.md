@@ -9,6 +9,7 @@ List of contents:
 - [`configuration`](Configuration)
   - [`config generator`](https://miscord.net/config-generator.html)
   - [`all config properties`](Configuration)
+  - [`creating a discord bot`](Creating-a-Discord-bot)
   - [`connections.yml`](Connections.yml)
   - [`[fb] formatting`](Format)
   - [`[fb] whitelist`](Whitelist)
