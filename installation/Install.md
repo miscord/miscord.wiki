@@ -8,7 +8,7 @@ Install Miscord using [NPM global package](NPM)
 
 ## :whale: Docker
 
-*Create a folder with your config.json + channels.yml*
+*Create a folder with your config.json + connections.yml*
 ```
-docker run -d -v your_folder:/config bjornskjald/miscord
+docker run -d -v your_folder:/config miscord/miscord
 ```
