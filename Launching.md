@@ -1,6 +1,6 @@
 ## Binaries/NPM install
 
-Run `miscord` in the console.
+Run `miscord` in the console.  
 _If you store your config somewhere else, you can run it with `miscord --config {path}`_ like this:  
 *In this example config is stored in a folder called miscord in your home directory*
 
