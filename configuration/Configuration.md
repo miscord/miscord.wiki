@@ -25,7 +25,7 @@
 | `username` | Messenger username | :heavy_multiplication_x: |
 | `password` | Messenger password | :heavy_multiplication_x: |
 | `forceLogin` | Skips login reviews (if any) | `true` |
-| `filter` | Messenger chat filtering (see more [here](filtering)) | `{ "whitelist": [], "blacklist": [] }` |
+| `whitelist` | Messenger chat whitelist (see more [here](whitelist)) | `[]` |
 | `format` | Format of the message (see [here](format)) | `*{username}*: {message}` |
 | `ignoreEmbeds` | Disables embed parsing from Discord | `false` |
 | `sourceFormat` | Format of the source in a Facebook message (see more [here](format)) | `{ "discord": "(Discord)", "messenger": "(Messenger: {name})" }` |
