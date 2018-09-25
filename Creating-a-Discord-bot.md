@@ -27,11 +27,11 @@
 
 - Copy the link below and replace (your id here) with your Client ID you copied before  
 ```
-https://discordapp.com/api/oauth2/authorize?client_id=(your id here)&permissions=537394256&scope=bot
+https://discordapp.com/api/oauth2/authorize?client_id=(your id here)&permissions=805829712&scope=bot
 ```
 Example link:
 ```
-https://discordapp.com/api/oauth2/authorize?client_id=4803666206452613&permissions=537394256&scope=bot
+https://discordapp.com/api/oauth2/authorize?client_id=4803666206452613&permissions=805829712&scope=bot
 ```
 
 - Open that link, choose your server and click "authorize"
