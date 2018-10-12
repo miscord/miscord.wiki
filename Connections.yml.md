@@ -29,4 +29,14 @@ testing:
   - type: messenger
     id: '1616656375118166'
     name: miscord-testing
+dev:
+  - type: discord
+    id: '461611312196091321'
+    name: dev-tests
+  - type: messenger
+    id: '1709943095783086'
+    name: dev-1
+  - type: messenger
+    id: '1458225837612649'
+    name: dev-2
 ```
