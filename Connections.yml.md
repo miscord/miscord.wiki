@@ -16,3 +16,17 @@ You can add as many endpoints to one connections as you want.
 
 On every launch Miscord will parse `connections.yml` to get a list of connections and will notify you if something's wrong.  
 For each connection endpoint there will be added a name, so it will be more readable.
+
+Example connections file (used live on [Miscord's Discord server](https://discord.gg/DkmTvVz) in `#testing`):
+```yaml
+__comment: >-
+  This is your connections.yml file. More info at
+  https://github.com/miscord/miscord/wiki/Connections.yml
+testing:
+  - type: discord
+    id: '433683136115900421'
+    name: testing
+  - type: messenger
+    id: '1616656375118166'
+    name: miscord-testing
+```
