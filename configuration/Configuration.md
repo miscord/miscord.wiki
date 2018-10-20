@@ -44,11 +44,11 @@ Default location of config file:
 |---------------|-------------|---------------|
 | `username` | Messenger username | :heavy_multiplication_x: |
 | `password` | Messenger password | :heavy_multiplication_x: |
-| `forceLogin` | Skips login reviews (if any) | `true` |
 | `whitelist` | Messenger chat whitelist (see more [here](whitelist)) | `[]` |
 | `format` | Format of the message (see [here](format)) | `*{username}*: {message}` |
-| `ignoreEmbeds` | Disables embed parsing from Discord | `false` |
 | `sourceFormat` | Format of the source in a Facebook message (see more [here](format)) | `{ "discord": "(Discord)", "messenger": "(Messenger: {name})" }` |
+| `ignoreEmbeds` | Disables embed parsing from Discord | `false` |
+| `attachmentTooLargeError` | Shows "attachment too large" error when sending to Discord | `true` |
 
 # Discord
 
@@ -64,3 +64,4 @@ Default location of config file:
 | `showFullNames` | Shows Facebook users' full names alongside their nicknames on Discord | `false` |
 | `createChannels` | Enables creating new channels if not found (enable if you want Miscord to create channels automatically according to your Messenger chats) | `false` |
 | `massMentions` | Allows mentioning `@everyone` and `@here` | `true` |
+| `userMentions` | Allows mentioning regular users/roles | `true` |
