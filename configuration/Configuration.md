@@ -16,11 +16,25 @@ Default location of config file:
 |---------------|-------------|---------------|
 | `logLevel` | Log level (see [here](https://github.com/npm/npmlog#loglevelprefix-message-)) | `info` |
 | `checkUpdates` | Enables checking updates on every launch | `false` |
-| `errorChannel` | [Channel/user ID](https://support.discordapp.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-) for reporting errors | (none) |
-| `commandChannel` | [Channel/user ID](https://support.discordapp.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-) for executing config commands | (none) |
-| `consoleTimestamps` | Shows timestamps in the console | `false` |
-| `logsTimestamps` | Shows timestamps in the logs | `true` |
 | `timezone` | Timezone for plan time parsing | (none) |
+
+# Channels
+
+**These values should be in the `"channels": {}` block**
+
+| Variable name | Description | Default value |
+|---------------|-------------|---------------|
+| `error` | Channel for reporting errors | (none) |
+| `command` | Channel for sending commands | (none) |
+
+# Timestamps
+
+**These values should be in the `"timestamps": {}` block**
+
+| Variable name | Description | Default value |
+|---------------|-------------|---------------|
+| `console` | Shows timestamps in the console | `false` |
+| `logs` | Shows timestamps in the logs | `true` |
 
 # Messenger
 
