@@ -46,7 +46,7 @@ Default location of config file:
 | `guild` | Discord guild (server) | (none) |
 | `category` | Discord category name/id on the server | (none) |
 | `renameChannels` | Renames channels according to Messenger | `true` |
-| `showEvents` | Shows Facebook events on Discord (**note: it's currently broken, see [#275](https://github.com/miscord/miscord/issues/275)**) | `false` |
+| `showEvents` | Shows Facebook events (join, leave, chat rename) on Discord | `false` |
 | `showFullNames` | Shows Facebook users' full names alongside their nicknames on Discord | `false` |
 | `createChannels` | Enables creating new channels if not found (enable if you want Miscord to create channels automatically according to your Messenger chats) | `false` |
 | `massMentions` | Allows mentioning `@everyone` and `@here` | `true` |
