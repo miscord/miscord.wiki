@@ -17,6 +17,7 @@ Default location of config file:
 | `logLevel` | Log level (see [here](https://github.com/npm/npmlog#loglevelprefix-message-)) | `info` |
 | `checkUpdates` | Enables checking updates on every launch | `false` |
 | `timezone` | Timezone for plan time parsing | (none) |
+| `ignoredSequences` | Sequences to ignore messages containing them | `[]` |
 
 # Channels
 
@@ -65,3 +66,5 @@ Default location of config file:
 | `createChannels` | Enables creating new channels if not found (enable if you want Miscord to create channels automatically according to your Messenger chats) | `false` |
 | `massMentions` | Allows mentioning `@everyone` and `@here` | `true` |
 | `userMentions` | Allows mentioning regular users/roles | `true` |
+| `ignoreBots` | Ignore all messages from bots (or webhooks) | `false` |
+| `ignoredUsers` | Ignored users (by ID) | `[]` |
