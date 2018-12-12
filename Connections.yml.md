@@ -1,3 +1,7 @@
+**Important links**
+- [How to get Discord IDs](https://support.discordapp.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-)
+- [How to get Messenger IDs](https://github.com/Bjornskjald/miscord/wiki/faq#where-to-find-thread-id)
+
 Your connection list is stored in a file named `connections.yml`.
 Example format:
 ```yaml
