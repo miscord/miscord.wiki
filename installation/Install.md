@@ -2,9 +2,18 @@
 
 Download the .exe from [here](https://github.com/miscord/miscord/releases/latest)
 
-## :apple: MacOS/:penguin: Linux
+## :penguin: Linux
 
 Install Miscord using [NPM global package](NPM)
+
+## :apple: macOS
+
+Install Miscord using [Homebrew](https://brew.sh/):
+```bash
+/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+brew tap miscord/homebrew
+brew cask install miscord
+```
 
 ## :whale: Docker
 
