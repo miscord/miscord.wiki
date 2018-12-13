@@ -11,7 +11,7 @@ Install Miscord using [NPM global package](NPM)
 Install Miscord using [Homebrew](https://brew.sh/):
 ```bash
 /usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
-brew tap miscord/homebrew
+brew tap miscord/miscord
 brew cask install miscord
 ```
 
