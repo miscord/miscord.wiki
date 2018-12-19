@@ -16,7 +16,8 @@ connection name:
 
 Each connection entry consists of "endpoint" blocks, which have 3 properties: `type` (discord/messenger), `id` and `name`.  
 When you add a new connection, `type` and `id` is required, `name` will be added automatically.  
-You can add as many endpoints to one connections as you want.
+You can add as many endpoints to one connections as you want.  
+Additionally, an endpoint can have a `readonly` property, which when set to `true` can make that endpoint read-only
 
 On every launch Miscord will parse `connections.yml` to get a list of connections and will notify you if something's wrong.  
 For each connection endpoint there will be added a name, so it will be more readable.
@@ -42,5 +43,6 @@ dev:
     name: dev-1
   - type: messenger
     id: '1458225837612649'
+    readonly: true
     name: dev-2
 ```
