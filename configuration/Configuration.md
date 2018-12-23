@@ -28,15 +28,6 @@ Default location of config file:
 | `error` | Channel for reporting errors | (none) |
 | `command` | Channel for sending commands | (none) |
 
-# Timestamps
-
-**These values should be in the `"timestamps": {}` block**
-
-| Variable name | Description | Default value |
-|---------------|-------------|---------------|
-| `console` | Shows timestamps in the console | `false` |
-| `logs` | Shows timestamps in the logs | `true` |
-
 # Messenger
 
 **These values should be in the `"messenger": {}` block**
