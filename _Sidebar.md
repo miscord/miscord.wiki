@@ -12,7 +12,6 @@ Welcome to Miscord's wiki!
   - [`get a token`](Creating-a-Discord-bot)
   - [`connections.yml`](Connections.yml)
   - [`[fb] formatting`](Format)
-  - [`[fb] whitelist`](Whitelist)
 - [`launching`](Launching)
 
 **Usage:**
