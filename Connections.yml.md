@@ -5,7 +5,7 @@
 Your connection list is stored in a file named `connections.yml`.
 Example format:
 ```yaml
-connection name:
+connection-name:
   - type: discord
     id: '1234'
     name: 'test channel'
@@ -21,6 +21,14 @@ Additionally, an endpoint can have a `readonly` property, which when set to `tru
 
 On every launch Miscord will parse `connections.yml` to get a list of connections and will notify you if something's wrong.  
 For each connection endpoint there will be added a name, so it will be more readable.
+
+You can also configure connections with commands.  
+The example above can be recreated using following commands:  
+```
+@Miscord add connection-name
+@Miscord link connection-name discord 1234
+@Miscord link connection-name messenger 5678
+```
 
 Example connections file (used live on [Miscord's Discord server](https://discord.gg/DkmTvVz) in `#testing`):
 ```yaml
@@ -45,4 +53,18 @@ dev:
     id: '1458225837612649'
     readonly: true
     name: dev-2
+```
+
+Command representation:  
+```
+@Miscord add testing
+@Miscord link testing discord 433683136115900421
+@Miscord link testing messenger 1616656375118166
+```
+```
+@Miscord add dev
+@Miscord link dev discord 461611312196091321
+@Miscord link dev messenger 1709943095783086
+@Miscord link dev messenger 1458225837612649
+@Miscord readonly dev 1458225837612649 true
 ```

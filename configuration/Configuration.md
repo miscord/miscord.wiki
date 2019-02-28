@@ -36,7 +36,6 @@ Default location of config file:
 |---------------|-------------|---------------|
 | `username` | Messenger username | :heavy_multiplication_x: |
 | `password` | Messenger password | :heavy_multiplication_x: |
-| `whitelist` | Messenger chat whitelist (see more [here](whitelist)) | `[]` |
 | `format` | Format of the message (see [here](format)) | `*{username}*: {message}` |
 | `sourceFormat` | Format of the source in a Facebook message (see more [here](format)) | `{ "discord": "(Discord)", "messenger": "(Messenger: {name})" }` |
 | `ignoreEmbeds` | Disables embed parsing from Discord | `false` |
