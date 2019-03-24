@@ -25,8 +25,8 @@ Default location of config file:
 
 | Variable name | Description | Default value |
 |---------------|-------------|---------------|
-| `error` | Channel for reporting errors | (none) |
-| `command` | Channel for sending commands | (none) |
+| `error` | Channel(s) for reporting errors, can be string or array | (none) |
+| `command` | Channel(s) for sending commands, can be string or array | (none) |
 
 # Messenger
 
