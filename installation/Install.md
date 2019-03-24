@@ -1,10 +1,8 @@
 ## :checkered_flag: Windows
-
-- Download the .exe [here](https://download.miscord.net/win.zip) (32-bit version [here](https://download.miscord.net/win32.zip))
+Download the .exe [here](https://download.miscord.net/win.zip) (32-bit version [here](https://download.miscord.net/win32.zip))
 
 ## :penguin: Linux
-
-- Download the executable [here](https://download.miscord.net/linux.zip) (32-bit version [here](https://download.miscord.net/linux32.zip))
+Download the executable [here](https://download.miscord.net/linux.zip) (32-bit version [here](https://download.miscord.net/linux32.zip))
 
 ## :apple: macOS
 
@@ -14,8 +12,7 @@ Install Miscord using [Homebrew](https://brew.sh/):
 brew tap miscord/miscord
 brew cask install miscord
 ```
-
-Or download the app directly [here](https://download.miscord.net/macapp.zip)
+or download the app directly [here](https://download.miscord.net/macapp.zip)
 
 ## :whale: Docker
 
@@ -30,9 +27,9 @@ docker run -d -v path_to_your_folder:/config miscord/miscord
 (On Mac or Linux, prefix `sudo` is needed if you are not root user, i.e. `sudo npm install -g miscord`)  
 You can follow the guide [here](https://github.com/sindresorhus/guides/blob/master/npm-global-without-sudo.md) to install global packages without admin permissions
 
-## After installation:
+## :wrench: After installation:
 
-- Create a Discord bot (help [here](Creating-a-Discord-bot))
+- Create a Discord bot (see [here](Creating-a-Discord-bot))
 - Create a dedicated Facebook account (make it look believable; fake name (you can set the nickname for it in the chat), maybe profile pic?)
 - Generate config [here](https://miscord.net/config-generator.html) - config options explained [here](Configuration)
-- Build your connections (help [here](Connections.yml), you have to do it by hand for now)
+- Build your connections (see [here](Connections.yml), you have to do it by hand for now)
