@@ -1,10 +1,11 @@
-## :checkered_flag: Windows
+## Installation
+### :checkered_flag: Windows
 Download the .exe [here](https://download.miscord.net/win.zip) (32-bit version [here](https://download.miscord.net/win32.zip))
 
-## :penguin: Linux
+### :penguin: Linux
 Download the executable [here](https://download.miscord.net/linux.zip) (32-bit version [here](https://download.miscord.net/linux32.zip))
 
-## :apple: macOS
+### :apple: macOS
 
 Install Miscord using [Homebrew](https://brew.sh/):
 ```bash
@@ -14,14 +15,19 @@ brew cask install miscord
 ```
 or download the app directly [here](https://download.miscord.net/macapp.zip)
 
-## :whale: Docker
+### :whale: Docker
 
-*Create a folder/volume with your data*
+**Volume example:**
 ```
-docker run -d -v path_to_your_folder:/config miscord/miscord
+docker volume create miscord
+docker run -d -v miscord:/config miscord/miscord
+```
+**Folder example:**
+```
+docker run -d -v /home/bjorn/Documents/miscord:/config miscord/miscord
 ```
 
-## NPM (for all platforms)
+### NPM (for all platforms)
 - Install Node.js using instructions [here](node.js)
 - Install Miscord using `npm install -g miscord`
 (On Mac or Linux, prefix `sudo` is needed if you are not root user, i.e. `sudo npm install -g miscord`)  
