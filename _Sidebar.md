@@ -3,9 +3,6 @@ Welcome to Miscord's wiki!
 **Setup:**
 
 - [`installation`](Install)
-  - [`npm`](NPM)
-  - [`binaries`](https://github.com/miscord/miscord/releases/latest)
-  - [`docker`](Install#Docker)
 - [`configuration`](Configuration)
   - [`config generator`](https://miscord.net/config-generator.html)
   - [`detailed config`](Configuration)
