@@ -36,6 +36,10 @@ You can follow the guide [here](https://github.com/sindresorhus/guides/blob/mast
 ## :wrench: After installation:
 
 - Create a Discord bot (see [here](Creating-a-Discord-bot))
-- Create a dedicated Facebook account (make it look believable; fake name (you can set the nickname for it in the chat), maybe profile pic?)
+- Create a dedicated Facebook account
+  * make it look believable
+  * try to come up or generate a fake name (you can set the nickname for it in the chat)
+  * you can use a profile picture from https://thispersondoesnotexist.com/ 
+  * log into it on a phone (Messenger app)
 - Generate config [here](https://miscord.net/config-generator.html) - config options explained [here](Configuration)
 - Build your connections (see [here](Connections.yml), you have to do it by hand for now)
