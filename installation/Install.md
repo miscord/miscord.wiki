@@ -1,5 +1,3 @@
-## Installation
-
 ### Standard
 
 <details><summary>:checkered_flag: Windows</summary><p>
